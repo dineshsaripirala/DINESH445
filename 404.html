@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>404 - Page Not Found — Stackly IT Solutions</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .error-container {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .error-content {
+      text-align: center;
+      z-index: 10;
+      position: relative;
+    }
+
+    .error-code {
+      font-size: clamp(6rem, 15vw, 12rem);
+      font-weight: 900;
+      background: linear-gradient(135deg, #6366f1, #8b5cf6, #ec4899);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin: 0;
+      line-height: 1;
+      animation: float 3s ease-in-out infinite;
+      text-shadow: 0 20px 40px rgba(99, 102, 241, 0.3);
+    }
+
+    .error-title {
+      font-size: clamp(1.5rem, 5vw, 2.5rem);
+      color: #f1f5f9;
+      margin: 1rem 0;
+      font-weight: 700;
+      animation: slideInDown 0.8s ease-out;
+    }
+
+    .error-description {
+      font-size: 1.1rem;
+      color: #cbd5e1;
+      margin: 1.5rem 0 2.5rem 0;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+      animation: slideInUp 0.8s ease-out 0.2s both;
+      line-height: 1.6;
+    }
+
+    .back-button {
+      display: inline-block;
+      padding: 1rem 2rem;
+      background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      color: white;
+      text-decoration: none;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+      animation: slideInUp 0.8s ease-out 0.4s both;
+      box-shadow: 0 10px 30px rgba(99, 102, 241, 0.3);
+      border: none;
+      cursor: pointer;
+    }
+
+    .back-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 15px 40px rgba(99, 102, 241, 0.4);
+    }
+
+    .back-button:active {
+      transform: translateY(0);
+    }
+
+    /* Floating particles animation */
+    .particles {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .particle {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background: radial-gradient(circle at 30% 30%, #6366f1, #8b5cf6);
+      border-radius: 50%;
+      opacity: 0.5;
+      animation: float-particle linear infinite;
+      filter: blur(1px);
+    }
+
+    .particle:nth-child(1) {
+      width: 20px;
+      height: 20px;
+      top: 10%;
+      left: 10%;
+      animation-duration: 20s;
+      opacity: 0.3;
+    }
+
+    .particle:nth-child(2) {
+      width: 15px;
+      height: 15px;
+      top: 20%;
+      left: 80%;
+      animation-duration: 25s;
+      opacity: 0.4;
+    }
+
+    .particle:nth-child(3) {
+      width: 12px;
+      height: 12px;
+      top: 60%;
+      left: 5%;
+      animation-duration: 30s;
+      opacity: 0.35;
+    }
+
+    .particle:nth-child(4) {
+      width: 18px;
+      height: 18px;
+      top: 70%;
+      left: 90%;
+      animation-duration: 22s;
+      opacity: 0.3;
+    }
+
+    .particle:nth-child(5) {
+      width: 14px;
+      height: 14px;
+      top: 40%;
+      left: 50%;
+      animation-duration: 28s;
+      opacity: 0.4;
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-20px);
+      }
+    }
+
+    @keyframes float-particle {
+      0% {
+        transform: translate(0, 0) rotate(0deg);
+        opacity: 0;
+      }
+      10% {
+        opacity: 0.5;
+      }
+      90% {
+        opacity: 0.5;
+      }
+      100% {
+        transform: translate(100px, -100vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    @keyframes slideInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes slideInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Glow effect */
+    .glow {
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.3) 0%, rgba(99, 102, 241, 0) 70%);
+      border-radius: 50%;
+      filter: blur(40px);
+      animation: pulse-glow 4s ease-in-out infinite;
+    }
+
+    .glow:nth-child(1) {
+      top: 10%;
+      left: 10%;
+      width: 400px;
+      height: 400px;
+    }
+
+    .glow:nth-child(2) {
+      bottom: 20%;
+      right: 10%;
+      width: 350px;
+      height: 350px;
+      animation-delay: 2s;
+    }
+
+    @keyframes pulse-glow {
+      0%, 100% {
+        opacity: 0.3;
+        transform: scale(1);
+      }
+      50% {
+        opacity: 0.6;
+        transform: scale(1.1);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .error-code {
+        font-size: 5rem;
+      }
+
+      .error-title {
+        font-size: 1.5rem;
+      }
+
+      .error-description {
+        font-size: 1rem;
+        padding: 0 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="error-container">
+    <div class="particles">
+      <div class="glow"></div>
+      <div class="glow"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+    </div>
+
+    <div class="error-content">
+      <h1 class="error-code">404</h1>
+      <h2 class="error-title">Page Not Found</h2>
+      <p class="error-description">
+        The page you're looking for doesn't exist or has been moved. Let's get you back on track.
+      </p>
+      <button class="back-button" onclick="window.location.href='index.html'">
+        ← Back to Home
+      </button>
+    </div>
+  </div>
+</body>
+</html>

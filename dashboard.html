@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard — Stackly IT Solutions</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="dashboard" class="auth-pending">
+  <header class="site-header">
+    <div class="container site-nav">
+      <a class="brand" href="index.html">
+        <!--<img src="c:\Users\sarip\OneDrive\Pictures\Screenshots\Screenshot 2026-05-23 101912.png" alt="Stackly Logo" class="brand-icon" style="width: 42px; height: 42px; object-fit: contain;">-->
+        <span class="brand-text"><span class="name">Stackly IT Solutions</span><span class="meta">Bengaluru · India</span></span>
+      </a>
+      <nav class="nav-links" id="mobile-menu">
+        <a class="nav-link" data-page="home" href="index.html">Home</a>
+        <a class="nav-link" data-page="services" href="services.html">Services</a>
+        <a class="nav-link" data-page="solutions" href="solutions.html">Solutions</a>
+        <a class="nav-link" data-page="about" href="about.html">About</a>
+        <a class="nav-link" data-page="contact" href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="button-outline" id="sign-out-link" href="signin.html">Sign Out</a>
+        <button class="button-ghost mobile-toggle" id="mobile-menu-btn">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-top:1rem;">
+      <div class="container">
+        <div style="margin-bottom:2rem;">
+          <h1 id="dashboard-welcome" style="font-size:2.5rem;margin-bottom:0.5rem;">Welcome back!</h1>
+          <p id="dashboard-email" style="font-size:1.1rem;color:#64748b;">Email: user@example.com</p>
+        </div>
+
+        <!-- Overview Stats -->
+        <div class="grid-4" style="margin-bottom:3rem;">
+          <div class="card" style="padding:1.5rem;text-align:center;">
+            <div style="font-size:2.5rem;font-weight:bold;color:#6366f1;margin-bottom:0.5rem;">450+</div>
+            <p style="color:#64748b;margin:0;font-size:0.95rem;">Total Projects</p>
+          </div>
+          <div class="card" style="padding:1.5rem;text-align:center;">
+            <div style="font-size:2.5rem;font-weight:bold;color:#8b5cf6;margin-bottom:0.5rem;">180+</div>
+            <p style="color:#64748b;margin:0;font-size:0.95rem;">Active Clients</p>
+          </div>
+          <div class="card" style="padding:1.5rem;text-align:center;">
+            <div style="font-size:2.5rem;font-weight:bold;color:#ec4899;margin-bottom:0.5rem;">$2.5M</div>
+            <p style="color:#64748b;margin:0;font-size:0.95rem;">Revenue YTD</p>
+          </div>
+          <div class="card" style="padding:1.5rem;text-align:center;">
+            <div style="font-size:2.5rem;font-weight:bold;color:#14b8a6;margin-bottom:0.5rem;">98%</div>
+            <p style="color:#64748b;margin:0;font-size:0.95rem;">Satisfaction Rate</p>
+          </div>
+        </div>
+
+        <!-- Charts and Graphs -->
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(400px,1fr));gap:2rem;margin-bottom:3rem;">
+          <!-- Revenue Chart -->
+          <div class="card" style="padding:2rem;">
+            <h3 style="margin-top:0;margin-bottom:1.5rem;color:#1e293b;">Revenue Trend</h3>
+            <svg viewBox="0 0 400 200" style="width:100%;height:200px;">
+              <defs>
+                <linearGradient id="chartGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" style="stop-color:#6366f1;stop-opacity:0.3" />
+                  <stop offset="100%" style="stop-color:#6366f1;stop-opacity:0" />
+                </linearGradient>
+              </defs>
+              <polyline points="30,150 80,100 130,120 180,60 230,80 280,40 330,70 370,30" style="fill:none;stroke:#6366f1;stroke-width:3;stroke-linejoin:round;" />
+              <polyline points="30,150 80,100 130,120 180,60 230,80 280,40 330,70 370,30 370,200 30,200" style="fill:url(#chartGradient);" />
+              <circle cx="30" cy="150" r="4" style="fill:#6366f1;" />
+              <circle cx="80" cy="100" r="4" style="fill:#6366f1;" />
+              <circle cx="130" cy="120" r="4" style="fill:#6366f1;" />
+              <circle cx="180" cy="60" r="4" style="fill:#6366f1;" />
+              <circle cx="230" cy="80" r="4" style="fill:#6366f1;" />
+              <circle cx="280" cy="40" r="4" style="fill:#6366f1;" />
+              <circle cx="330" cy="70" r="4" style="fill:#6366f1;" />
+              <circle cx="370" cy="30" r="4" style="fill:#6366f1;" />
+            </svg>
+            <div style="margin-top:1rem;display:flex;gap:1rem;justify-content:space-around;font-size:0.85rem;color:#64748b;">
+              <div>Jan</div><div>Feb</div><div>Mar</div><div>Apr</div><div>May</div><div>Jun</div><div>Jul</div><div>Aug</div>
+            </div>
+          </div>
+
+          <!-- Project Status Chart -->
+          <div class="card" style="padding:2rem;">
+            <h3 style="margin-top:0;margin-bottom:1.5rem;color:#1e293b;">Project Status</h3>
+            <div style="display:flex;flex-direction:column;gap:1.5rem;">
+              <div>
+                <div style="display:flex;justify-content:space-between;margin-bottom:0.5rem;font-size:0.9rem;">
+                  <span style="color:#1e293b;">Completed</span>
+                  <span style="color:#6366f1;font-weight:bold;">65%</span>
+                </div>
+                <div style="background:#e2e8f0;height:8px;border-radius:4px;overflow:hidden;">
+                  <div style="background:linear-gradient(90deg,#6366f1,#8b5cf6);height:100%;width:65%;"></div>
+                </div>
+              </div>
+              <div>
+                <div style="display:flex;justify-content:space-between;margin-bottom:0.5rem;font-size:0.9rem;">
+                  <span style="color:#1e293b;">In Progress</span>
+                  <span style="color:#8b5cf6;font-weight:bold;">25%</span>
+                </div>
+                <div style="background:#e2e8f0;height:8px;border-radius:4px;overflow:hidden;">
+                  <div style="background:linear-gradient(90deg,#8b5cf6,#ec4899);height:100%;width:25%;"></div>
+                </div>
+              </div>
+              <div>
+                <div style="display:flex;justify-content:space-between;margin-bottom:0.5rem;font-size:0.9rem;">
+                  <span style="color:#1e293b;">On Hold</span>
+                  <span style="color:#ec4899;font-weight:bold;">10%</span>
+                </div>
+                <div style="background:#e2e8f0;height:8px;border-radius:4px;overflow:hidden;">
+                  <div style="background:linear-gradient(90deg,#ec4899,#f43f5e);height:100%;width:10%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recent Projects -->
+        <div class="card" style="padding:2rem;margin-bottom:3rem;">
+          <h3 style="margin-top:0;margin-bottom:1.5rem;color:#1e293b;">Recent Projects</h3>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem;">
+            <div style="border:1px solid #e2e8f0;border-radius:8px;padding:1.5rem;">
+              <h4 style="margin-top:0;margin-bottom:0.5rem;color:#1e293b;">E-Commerce Platform</h4>
+              <p style="color:#64748b;font-size:0.9rem;margin-bottom:1rem;">Building scalable shopping system</p>
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span style="background:#e0f2fe;color:#0369a1;padding:0.25rem 0.75rem;border-radius:12px;font-size:0.85rem;font-weight:500;">In Progress</span>
+                <span style="color:#64748b;font-size:0.85rem;">75% Done</span>
+              </div>
+            </div>
+            <div style="border:1px solid #e2e8f0;border-radius:8px;padding:1.5rem;">
+              <h4 style="margin-top:0;margin-bottom:0.5rem;color:#1e293b;">Healthcare App</h4>
+              <p style="color:#64748b;font-size:0.9rem;margin-bottom:1rem;">Patient management system</p>
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span style="background:#dbeafe;color:#1e40af;padding:0.25rem 0.75rem;border-radius:12px;font-size:0.85rem;font-weight:500;">Planning</span>
+                <span style="color:#64748b;font-size:0.85rem;">20% Done</span>
+              </div>
+            </div>
+            <div style="border:1px solid #e2e8f0;border-radius:8px;padding:1.5rem;">
+              <h4 style="margin-top:0;margin-bottom:0.5rem;color:#1e293b;">Mobile Dashboard</h4>
+              <p style="color:#64748b;font-size:0.9rem;margin-bottom:1rem;">Real-time analytics dashboard</p>
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span style="background:#dcfce7;color:#16a34a;padding:0.25rem 0.75rem;border-radius:12px;font-size:0.85rem;font-weight:500;">Completed</span>
+                <span style="color:#64748b;font-size:0.85rem;">100% Done</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Action Buttons -->
+        <div style="background:#f8fafc;border-radius:12px;padding:2rem;margin-bottom:3rem;">
+          <h3 style="margin-top:0;margin-bottom:1.5rem;color:#1e293b;">Quick Actions</h3>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;">
+            <button class="button" onclick="handleAction('New Project')">New Project</button>
+            <button class="button" onclick="handleAction('View Reports')">View Reports</button>
+            <button class="button" onclick="handleAction('Schedule Meeting')">Schedule Meeting</button>
+            <button class="button-outline" onclick="handleAction('Download Invoice')">Download Invoice</button>
+            <button class="button-outline" onclick="handleAction('Contact Support')">Contact Support</button>
+            <button class="button-outline" onclick="handleAction('View Settings')">View Settings</button>
+          </div>
+        </div>
+
+        <!-- Performance Metrics -->
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;margin-bottom:3rem;">
+          <div class="card" style="padding:2rem;">
+            <h4 style="margin-top:0;margin-bottom:1rem;color:#1e293b;">Team Performance</h4>
+            <div style="display:flex;align-items:center;justify-content:space-around;">
+              <div style="text-align:center;">
+                <div style="width:100px;height:100px;border-radius:50%;border:8px solid #e2e8f0;display:flex;align-items:center;justify-content:center;border-top-color:#6366f1;border-right-color:#8b5cf6;animation:spin 3s linear infinite;">
+                  <div style="text-align:center;">
+                    <div style="font-size:1.8rem;font-weight:bold;color:#6366f1;">92%</div>
+                    <div style="font-size:0.75rem;color:#64748b;">Efficiency</div>
+                  </div>
+                </div>
+              </div>
+              <div style="flex:1;margin-left:1rem;">
+                <p style="margin:0;color:#64748b;font-size:0.9rem;">Team is performing at peak levels with excellent collaboration metrics.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" style="padding:2rem;">
+            <h4 style="margin-top:0;margin-bottom:1rem;color:#1e293b;">Client Satisfaction</h4>
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:1.5rem;">
+              <div style="flex:1;">
+                <div style="font-size:3rem;font-weight:bold;color:#14b8a6;margin-bottom:0.5rem;">4.8/5</div>
+                <p style="margin:0;color:#64748b;font-size:0.85rem;">★★★★★ Based on 45 reviews</p>
+              </div>
+              <div style="text-align:center;flex:1;">
+                <svg viewBox="0 0 100 100" style="width:80px;height:80px;">
+                  <circle cx="50" cy="50" r="45" style="fill:none;stroke:#e2e8f0;stroke-width:8;" />
+                  <circle cx="50" cy="50" r="45" style="fill:none;stroke:#14b8a6;stroke-width:8;stroke-dasharray:283;stroke-dashoffset:71;transform:rotate(-90deg);transform-origin:center;" />
+                  <text x="50" y="55" text-anchor="middle" style="font-size:20px;font-weight:bold;fill:#14b8a6;">96%</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <style>
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+    }
+  </style>
+
+  <footer class="footer">
+    <div class="container footer-columns">
+      <div class="footer-brand">
+        <!--<img src="assets/images/logo.svg" alt="Stackly Logo" class="brand-icon" style="width: 42px; height: 42px; object-fit: contain;">-->
+        <div>
+          <a class="footer-title footer-brand-link" href="index.html">Stackly IT Solutions</a>
+          <p class="footer-caption">Bengaluru · India</p>
+        </div>
+      </div>
+      <div>
+        <p class="footer-title">Navigate</p>
+        <a class="footer-link" href="services.html">Services</a>
+        <a class="footer-link" href="contact.html">Contact</a>
+      </div>
+      <div>
+        <p class="footer-title">Support</p>
+        <a class="footer-link" href="mailto:hello@stackly.io">hello@stackly.io</a>
+      </div>
+    </div>
+    <div class="container" style="margin-top:2rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
+      <p class="footer-caption">© 2025 Stackly IT Solutions. Made with ♥ in Bengaluru.</p>
+      <p class="footer-caption">HSR Layout, Bengaluru, Karnataka</p>
+    </div>
+  </footer>
+  <script src="scripts.js"></script>
+</body>
+</html>

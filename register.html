@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Create Account — Stackly IT Solutions</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="signin">
+  <header class="site-header">
+    <div class="container site-nav">
+      <a class="brand" href="index.html">
+        <!--<img src="c:\Users\sarip\OneDrive\Pictures\Screenshots\Screenshot 2026-05-23 101912.png" alt="Stackly Logo" class="brand-icon" style="width: 42px; height: 42px; object-fit: contain;">-->
+        <span class="brand-text"><span class="name">Stackly IT Solutions</span><span class="meta">Bengaluru · India</span></span>
+      </a>
+      <nav class="nav-links" id="mobile-menu">
+        <a class="nav-link" data-page="home" href="index.html">Home</a>
+        <a class="nav-link" data-page="services" href="services.html">Services</a>
+        <a class="nav-link" data-page="solutions" href="solutions.html">Solutions</a>
+        <a class="nav-link" data-page="about" href="about.html">About</a>
+        <a class="nav-link" data-page="contact" href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="button-outline" href="signin.html" id="sign-in-btn-nav">Sign In</a>
+        <a class="button-outline" href="contact.html">Contact</a>
+        <button class="button-ghost mobile-toggle" id="mobile-menu-btn">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Create account</span>
+          <h1>Start your Stackly journey.</h1>
+          <p>Register to manage projects, track delivery, and access your dashboard.</p>
+          <div style="display:flex;gap:1rem;flex-wrap:wrap;">
+            <a class="button" href="signin.html">Sign In</a>
+            <a class="button-outline" href="index.html">Back to Home</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1514389763034-8f6d0bbd7c2a?w=1200&q=70" alt="Create account visual" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container" style="max-width:480px; margin:0 auto;">
+        <div class="section-title">
+          <div class="eyebrow">Register</div>
+          <h2>Create your account.</h2>
+        </div>
+        <form id="register-form" style="display:grid;gap:1rem;">
+          <input id="register-name" type="text" placeholder="Full name" autocomplete="name" required />
+          <div class="form-error" id="register-name-error"></div>
+          <input id="register-email" type="email" placeholder="Email address" autocomplete="email" required />
+          <div class="form-error" id="register-email-error"></div>
+          <input id="register-password" type="password" placeholder="Password" autocomplete="new-password" required />
+          <div class="form-error" id="register-password-error"></div>
+          <input id="register-confirm" type="password" placeholder="Confirm password" autocomplete="new-password" required />
+          <div class="form-error" id="register-confirm-error"></div>
+          <button class="button" type="submit">Create Account</button>
+        </form>
+        <div style="margin-top:1.5rem;text-align:center;color:#64748b;">
+          <p>Already have an account? <a class="footer-link" href="signin.html">Sign in</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-columns">
+      <div class="footer-brand">
+        <!--<img src="assets/images/logo.svg" alt="Stackly Logo" class="brand-icon" style="width: 42px; height: 42px; object-fit: contain;">-->
+        <div>
+          <a class="footer-title footer-brand-link" href="index.html">Stackly IT Solutions</a>
+          <p class="footer-caption">Bengaluru · India</p>
+        </div>
+      </div>
+      <div>
+        <p class="footer-title">Navigate</p>
+        <a class="footer-link" href="index.html">Home</a>
+        <a class="footer-link" href="services.html">Services</a>
+      </div>
+      <div>
+        <p class="footer-title">Help</p>
+        <a class="footer-link" href="mailto:hello@stackly.io">hello@stackly.io</a>
+        <a class="footer-link" href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="container" style="margin-top:2rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
+      <p class="footer-caption">© 2025 Stackly IT Solutions. Made with ♥ in Bengaluru.</p>
+      <p class="footer-caption">HSR Layout, Bengaluru, Karnataka</p>
+    </div>
+  </footer>
+  <script src="scripts.js"></script>
+</body>
+</html>
